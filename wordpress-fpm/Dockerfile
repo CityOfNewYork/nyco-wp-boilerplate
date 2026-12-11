@@ -1,4 +1,4 @@
-FROM wordpress:6.8.1-php8.1-fpm-alpine
+FROM wordpress:6.8.3-php8.4-fpm-alpine
 
 # If you are working behind a proxy, uncomment the next block and replace {{ proxy }} with your proxy
 # ENV PROXY {{ proxy }}
